@@ -1,0 +1,28 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Video checkpoint fixture</title>
+<style>
+  body { margin: 0; }
+  .mooc-video-player { position: relative; width: 850px; height: 650px; }
+  video { position: absolute; inset: 0; width: 850px; height: 650px; }
+  .mooc-video-player__anchor-overlay { position: absolute; inset: 0; }
+  .checkpoint { box-sizing: border-box; margin: 20px auto; width: 768px; padding: 32px; background: white; }
+  .anchor-option { display: flex; align-items: center; gap: 8px; padding-top: 10px; }
+  p { margin: 0; line-height: 24px; }
+  button { margin-top: 20px; }
+</style>
+<div class="mooc-video-player">
+  <video></video>
+  <div class="mooc-video-player__anchor-overlay is-blocking" role="dialog" aria-modal="true">
+    <div class="checkpoint">
+      <div class="rich-text-unit-renderer"><p><span>Which of these shapes have four sides? ( &nbsp;&nbsp;)</span></p></div>
+      <div class="mt-4">
+        <label class="anchor-option"><input type="checkbox" name="shapes"><span>A.</span><div class="rich-text-unit-renderer anchor-option-content"><p><span><span>&nbsp;Square</span></span></p><p><br></p></div></label>
+        <label class="anchor-option"><input type="checkbox" name="shapes"><span>B.</span><div class="rich-text-unit-renderer anchor-option-content"><p><span>Triangle</span></p></div></label>
+        <label class="anchor-option"><input type="checkbox" name="shapes"><span>C.</span><div class="rich-text-unit-renderer anchor-option-content"><p><span>Pentagon</span></p></div></label>
+        <label class="anchor-option"><input type="checkbox" name="shapes"><span>D.</span><div class="rich-text-unit-renderer anchor-option-content"><p><span>Rectangle</span></p></div></label>
+      </div>
+      <button type="button" disabled>提交</button>
+    </div>
+  </div>
+</div>
