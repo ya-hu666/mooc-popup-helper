@@ -1,15 +1,16 @@
 # MOOC 视频弹题助手
 
-中国大学 MOOC 视频弹题的第三方用户脚本，支持自定义模型，兼容 OCS Desktop 单题联调。启动自动答题后，脚本识别播放器里的单选、多选和判断题，调用模型选择答案，提交后检查视频是否恢复播放。
+**请搭配 OCS Desktop 使用。** 这是支持自定义模型的中国大学 MOOC 视频弹题第三方用户脚本。启动自动答题后，脚本识别播放器里的单选、多选和判断题，调用模型选择答案，提交后检查视频是否恢复播放。
 
 [下载最新版安装脚本](https://github.com/ya-hu666/mooc-popup-helper/releases/latest/download/mooc-popup-helper.user.js) · [版本记录](https://github.com/ya-hu666/mooc-popup-helper/releases)
 
 ## 安装与配置
 
-1. 在 Chrome 或 Chromium 中安装脚本猫，按浏览器要求开启用户脚本支持，再导入 `mooc-popup-helper.user.js`。从源码构建时，文件位于 `dist/`。更新旧版时，在脚本猫编辑器中用新版内容替换原脚本，保存后刷新课程页，可沿用同一脚本已保存的配置。 [脚本猫安装说明](https://docs.scriptcat.org/docs/use/open-dev/)
-2. 在课程页展开「设置」，填写 API 地址、模型 ID 和 API Key，再点「保存」。新安装初始为空。可以点「使用 Google AI Studio」填入 Gemini 预设，也可以填写自己的 OpenAI 兼容接口。
-3. 设置里的「纯文本测试」适用于文本模型。面板上的「连接测试」发送一张合成图片，用于验证图文输入。脚本猫首次访问自定义域名时可能弹出授权请求，确认是自己配置的域名后再授权。 [脚本猫 API 文档](https://docs.scriptcat.org/docs/dev/api/)
-4. 点「启动自动答题」后播放课程视频，或使用「提取预览」「AI 答案预览」检查当前弹题。点「暂停」停止运行。使用 OCS Desktop 启动的浏览器还可在预览后点「单题联调」。
+1. 安装并打开 OCS Desktop，从 OCS Desktop 启动课程浏览器。 [OCS Desktop 官方项目](https://github.com/ocsjs/ocs-desktop)
+2. 在该浏览器的脚本猫中导入 `mooc-popup-helper.user.js`，并按浏览器要求开启用户脚本支持。从源码构建时，文件位于 `dist/`。更新旧版时，用新版内容替换原脚本，保存后刷新课程页，即可沿用原有配置。 [脚本猫安装说明](https://docs.scriptcat.org/docs/use/open-dev/)
+3. 在课程页展开「设置」，填写 API 地址、模型 ID 和 API Key，再点「保存」。新安装初始为空。可以点「使用 Google AI Studio」填入 Gemini 预设，也可以填写自己的 OpenAI 兼容接口。
+4. 设置里的「纯文本测试」适用于文本模型。面板上的「连接测试」发送一张合成图片，用于验证图文输入。脚本猫首次访问自定义域名时可能弹出授权请求，确认是自己配置的域名后再授权。 [脚本猫 API 文档](https://docs.scriptcat.org/docs/dev/api/)
+5. 点「启动自动答题」后播放课程视频，或用「提取预览」「AI 答案预览」检查当前弹题。点「暂停」停止运行。使用「单题联调」时，保持 OCS Desktop 运行并在它启动的浏览器中操作，先点「AI 答案预览」，再点「单题联调」。
 
 | 配置项 | 填写方式 |
 | --- | --- |
